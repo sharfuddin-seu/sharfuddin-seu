@@ -86,6 +86,23 @@ Hello! I'm **Md. Sharfuddin**, a Computer Science and Engineering student at **S
 
 My research focuses on developing interpretable, reliable, fair, and computationally efficient machine learning solutions.
 
+
+## Research Domains
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-blue?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-green?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Deep_Learning-purple?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Explainable_AI-orange?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Healthcare_AI-red?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Natural_Language_Processing-8A2BE2?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Large_Language_Models-4169E1?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Federated_Learning-008080?style=flat-square"/>
+</p>
+
+---
+
+
 **Research Focus:**
 
 - Healthcare Prediction & Disease Classification
@@ -94,6 +111,64 @@ My research focuses on developing interpretable, reliable, fair, and computation
 - Predictive Analytics & Ensemble Learning
 - Trustworthy Artificial Intelligence
 - Data-Driven Healthcare Solutions
+
+
+## 📚 Research Publications
+
+### 🏥 Healthcare & Medical AI
+
+1. [Brain Stroke Risk Prediction Using Machine Learning, Deep Learning and Explainable AI](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:hqOjcs7Dif8C)
+
+2. [Explainable Machine Learning and Ensemble-Based Framework for Liver Cirrhosis Stage Prediction](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:UebtZRa9Y70C)
+
+3. [Explainable and Trustworthy Machine Learning for Alzheimer’s Disease Detection](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:roLk4NBRz8UC)
+
+4. [A Framework for Explainable Machine Learning-Based Early Disease Prediction in Healthcare](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:LkGwnXOMwfcC)
+
+5. [A Digital Health Framework for Continuous Activity Monitoring, Emotion Recognition and Behavior Prediction in Children with Autism](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:ufrVoPGSRksC)
+
+6. [A Hybrid Deep Learning Framework for Privacy-Preserving Sepsis Prediction](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:WF5omc3nYNoC)
+
+7. [ParkFuse: A Trust-Gated Late-Fusion Framework for Multimodal Parkinson’s Disease Detection](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:eQOLeE2rZwMC)
+
+8. [Artificial Intelligence in Diagnostic Laboratories: Knowledge, Attitude and Practice among Laboratory Professionals in Bangladesh](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:W7OEmFMy1HYC)
+
+9. [A Machine Learning Approach with XAI for Predicting Eye Health Risk Scores](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:YsMSGLbcyi4C)
+
+10. [Child Anemia Prediction using Machine Learning: A Comparative Analysis of Ensemble Methods](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:Tyk-4Ss8FVUC)
+
+11. [Chronic Kidney Disease Prediction using Machine Learning](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:qjMakFHDy7sC)
+
+12. [A Comparative Analysis of Machine Learning Techniques for the Automated Detection of Liver Cirrhosis](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:Y0pCki6q_DkC)
+
+13. [A Machine Learning & Ensemble Machine Learning Framework to Prediction of Heart Stroke](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:2osOgNQ5qMEC)
+
+14. [A Machine Learning Approach to Early Detection of Anxiety Disorder](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:IjCSPb-OGe4C)
+
+### 🔐 Cybersecurity & Environmental AI
+
+15. [Explainable Soft-Voting Ensemble Framework for Web Page Phishing Detection](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:Se3iqnhoufwC)
+
+16. [An Interpretable Machine Learning Framework for Flood Risk Prediction](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:_FxGoFyzp5QC)
+
+### 🌐 Interdisciplinary AI & Business Analytics
+
+17. [The Role of Artificial Intelligence in Addressing Antimicrobial Resistance](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:zYLM7Y9cAGgC)
+
+18. [A Strategic Management Accounting Framework for Employee Attrition Prediction using Advanced Machine Learning and XAI Techniques](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:9yKSN-GCB0IC)
+
+19. [Artificial Intelligence, Business Constraints, and Economic Barriers to Financial Inclusion among Rural Women in Bangladesh](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=VNTicYMAAAAJ&citation_for_view=VNTicYMAAAAJ:d1gkVwhDpl0C)
+
+---
+
+## Academic Affiliation
+
+**Department of Computer Science and Engineering**  
+Southeast University  
+Dhaka, Bangladesh
+
+🌐 [Official University Website](https://seu.edu.bd/)
+
 
 <div align="center">
 
